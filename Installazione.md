@@ -15,3 +15,8 @@ In the 2000s, with the rise of new media platforms and Web 2.0, fans discovered 
 [Per le emoji](https://www.webfx.com/tools/emoji-cheat-sheet/)
 
 <https://www.webfx.com/tools/emoji-cheat-sheet/>
+
+### Interni
+Vai alla [[Home]]
+
+Vai alla pagina [[Crediti]]
