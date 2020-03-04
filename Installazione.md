@@ -20,3 +20,5 @@ In the 2000s, with the rise of new media platforms and Web 2.0, fans discovered 
 Vai alla [[Home]]
 
 Vai alla pagina [[Crediti]]
+
+[[Vai al primo metodo |Installazione#Primo-Metodo]] 
