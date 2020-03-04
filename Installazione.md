@@ -7,3 +7,11 @@ The Bronx hip hop scene emerged in the mid-1970s from neighborhood block parties
 In 1990, Ronald "Bee-Stinger" Savage, a former member of the Zulu Nation, is credited for coining the term "Six elements of the Hip Hop Movement," inspired by Public Enemy's recordings. The "Six Elements Of The Hip Hop Movement" are: Consciousness Awareness, Civil Rights Awareness, Activism Awareness, Justice, Political Awareness, and Community Awareness in music. Ronald Savage is known as the Son of The Hip Hop Movement.
 
 In the 2000s, with the rise of new media platforms and Web 2.0, fans discovered and downloaded or streamed hip hop music through social networking sites beginning with Myspace, as well as from websites like YouTube, Worldstarhiphop, SoundCloud, and Spotify.
+
+
+## Link:
+
+### Esterni
+[Per le emoji](https://www.webfx.com/tools/emoji-cheat-sheet/)
+
+<https://www.webfx.com/tools/emoji-cheat-sheet/>
