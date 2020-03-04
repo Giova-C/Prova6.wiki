@@ -1,5 +1,5 @@
 * [[Home |Home]]
 * [[Installazione |Installazione]]
-  *  [[Primo Metodo |Primo-Metodo]]
-  *  [[Secondo Metodo |Secondo-metodo]] 
+  *  [[Primo Metodo |Installazione#Primo-Metodo]]
+  *  [[Secondo Metodo |Installazione#Secondo-metodo]] 
 
