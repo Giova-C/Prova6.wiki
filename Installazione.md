@@ -21,4 +21,6 @@ Vai alla [[Home]]
 
 Vai alla pagina [[Crediti]]
 
-Vai al [[Primo Metodo |Installazione#Primo-Metodo]] 
+Vai al [[Primo Metodo |Installazione#Primo-Metodo]]
+
+Vai al [[Secondo Metodo |Installazione#Secondo-Metodo]]
